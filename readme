@@ -56,11 +56,37 @@
 
 Главная страница:
 
-![Главная страница](docs/images/main-page.png)
+![Главная страница](file:///C:/Users/alina/Pictures/верхний%20ур/1.png)
+![Страница авторизации](file:///C:/Users/alina/Pictures/верхний%20ур/2.png)
+![Личный кабинет](file:///C:/Users/alina/Pictures/верхний%20ур/3.png)
+![Корзина](file:///C:/Users/alina/Pictures/верхний%20ур/4.png)
+![Избранное](file:///C:/Users/alina/Pictures/верхний%20ур/5.png)
+![Страница оформления доставки](file:///C:/Users/alina/Pictures/верхний%20ур/6.png)
+![Страница с информацией о магазине](file:///C:/Users/alina/Pictures/верхний%20ур/7.png)
+![Страница с инфомацией об оплате](file:///C:/Users/alina/Pictures/верхний%20ур/8.png)
+![Бренды магазина](file:///C:/Users/alina/Pictures/верхний%20ур/9.png)
+![Акции магазина](file:///C:/Users/alina/Pictures/верхний%20ур/10.png)
+![Каталог товаров](file:///C:/Users/alina/Pictures/верхний%20ур/11.png)
+![Странциа управления магазином](file:///C:/Users/alina/Pictures/верхний%20ур/12.png)
 
 ## 5. База данных
 
 СУБД: PostgreSQL
 
 ## 6. Архитектура и структура проекта
+
+## 7. Установка и запуск
+
+### Требования
+
+### Установка
+
+1. Клонировать репозиторий:
+
+## 8. Команда проекта
+
+| Участник | Зона ответственности | GitHub |
+| :--- | :--- | :--- |
+| Васильева Юля |  | [Профиль](https://github.com/mulletova) |
+| Алина Белых |  | [Профиль](https://github.com/rjnznnnnnnn) |
 
