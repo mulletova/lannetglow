@@ -1,4 +1,4 @@
-<img width="1034" height="519" alt="image" src="https://github.com/user-attachments/assets/8a2eaaee-7898-4451-9aa8-838e161484af" /><img width="1001" height="504" alt="image" src="https://github.com/user-attachments/assets/fa932002-6bf4-415f-9ed1-dc26809c6b45" /># Разработка интернет-магазина косметики
+# Разработка интернет-магазина косметики
 
 Статус: В разработке
 Учебная группа: К-ИСП-231
