@@ -55,6 +55,7 @@
 
 ### Скриншоты интерфейса
 
+# Главная страница
 ![Главная страница](1.png)
 ![Страница авторизации](<img width="1034" height="519" alt="image" src="https://github.com/user-attachments/assets/6f3710d1-00c5-432d-8ee3-991d2491dcfa" />
 )
