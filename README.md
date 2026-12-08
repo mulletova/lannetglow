@@ -57,28 +57,28 @@
 
 #### Главная страница
 ![Главная страница](1.png)
-![Страница авторизации](<img width="1034" height="519" alt="image" src="https://github.com/user-attachments/assets/6f3710d1-00c5-432d-8ee3-991d2491dcfa" />
-)
-![Личный кабинет](<img width="1041" height="519" alt="image" src="https://github.com/user-attachments/assets/3a3330e7-d307-4f6a-8454-8caf0d62f42f" />
-)
-![Корзина](<img width="1004" height="498" alt="image" src="https://github.com/user-attachments/assets/8c273921-8031-48c9-af3f-a4cc16d36e29" />
-)
-![Избранное](<img width="1014" height="515" alt="image" src="https://github.com/user-attachments/assets/835fd9d3-66a3-4dae-9759-c28cf13e28d1" />
-)
-![Страница оформления доставки](<img width="1011" height="506" alt="image" src="https://github.com/user-attachments/assets/731fb7fa-2364-4356-803e-fad104efe564" />
-)
-![Страница с информацией о магазине](<img width="1013" height="501" alt="image" src="https://github.com/user-attachments/assets/0a6ef44c-5bb8-4288-9ea9-40f8bc42001d" />
-)
-![Страница с информацией об оплате](<img width="1063" height="532" alt="image" src="https://github.com/user-attachments/assets/1639b99b-bc70-462c-8a0a-28159089fa17" />
-)
-![Бренды магазина](<img width="1063" height="530" alt="image" src="https://github.com/user-attachments/assets/c2cd3325-d371-46d2-b5af-91750ad13710" />
-)
-![Акции магазина](<img width="1063" height="538" alt="image" src="https://github.com/user-attachments/assets/e31059e8-2ba8-4f1d-a4bb-fc7d9c71d4f5" />
-)
-![Каталог товаров](<img width="1063" height="534" alt="image" src="https://github.com/user-attachments/assets/6a5c28c2-0c6e-4e38-afe9-6b92da32e92b" />
-)
-![Страница управления магазином](<img width="1081" height="540" alt="image" src="https://github.com/user-attachments/assets/18c53c0e-59c5-4538-8758-7cdc72d4056b" />
-)
+#### Страница авторизации
+![Страница авторизации](3.png)
+#### Личный кабинет
+![Личный кабинет]()
+#### Корзина
+![Корзина]()
+#### Избранное
+![Избранное]()
+#### Страница оформления доставки
+![Страница оформления доставки]()
+#### Страница с информацией о магазине
+![Страница с информацией о магазине]()
+#### Страница с информацией об оплате
+![Страница с информацией об оплате]()
+#### Бренды магазина
+![Бренды магазина]()
+#### Акции магазина
+![Акции магазина]()
+#### Каталог товаров
+![Каталог товаров]()
+#### Страница управления магазином
+![Страница управления магазином]()
 
 ## 5. База данных
 
